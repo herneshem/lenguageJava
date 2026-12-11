@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="77c5609f-82f0-402e-aa85-98c794e69348" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/lenguageJava.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lenguageJava.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/objects/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/objects/Coche/Coche.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/objects/armed/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/maven/archetype.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/archetype-resources/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/archetype-resources/src/main/java/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/archetype-resources/src/test/java/AppTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0001335807740797" />
+      <entry key="MS500" value="1.1683824628284523" />
+      <entry key="S2" value="1.815162983412298" />
+      <entry key="S5" value="2.5759734189167354" />
+      <entry key="S10" value="3.8151152129369517" />
+      <entry key="S30" value="9.77079370035491" />
+      <entry key="S60" value="14.583879223619771" />
+      <entry key="M2" value="19.05338723462665" />
+      <entry key="M5" value="24.45386823470313" />
+      <entry key="M10" value="30.10922979085328" />
+      <entry key="M15" value="36.62076406593892" />
+      <entry key="M30" value="59.34637875227711" />
+      <entry key="H1" value="95.66602166347013" />
+      <entry key="H2" value="132.3578547848102" />
+      <entry key="H4" value="159.38434342759024" />
+      <entry key="D1" value="188.3469396336167" />
+      <entry key="W1" value="194.03015092536756" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.374094996541646E-140" />
+      <entry key="S2" value="1.7040115243855547E-35" />
+      <entry key="S5" value="1.3332923582764062E-14" />
+      <entry key="S10" value="1.423692875321701E-7" />
+      <entry key="S30" value="0.00865899998867274" />
+      <entry key="S60" value="0.16292092089340432" />
+      <entry key="M2" value="0.7742140683722716" />
+      <entry key="M5" value="2.2230747664581663" />
+      <entry key="M10" value="4.739674337975363" />
+      <entry key="M15" value="7.861232711203769" />
+      <entry key="M30" value="17.022672701099896" />
+      <entry key="H1" value="29.201878163201165" />
+      <entry key="H2" value="40.31184047826147" />
+      <entry key="H4" value="48.09042945551547" />
+      <entry key="D1" value="56.172939669603785" />
+      <entry key="W1" value="57.734276528333396" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9527034139046878" />
+      <entry key="MS500" value="1.136376644463636" />
+      <entry key="S2" value="1.790028075704998" />
+      <entry key="S5" value="2.5625926685717815" />
+      <entry key="S10" value="3.806618567017676" />
+      <entry key="S30" value="9.771559789602977" />
+      <entry key="S60" value="14.72435345491333" />
+      <entry key="M2" value="19.784043670598038" />
+      <entry key="M5" value="26.63114745172951" />
+      <entry key="M10" value="34.8030563690197" />
+      <entry key="M15" value="44.43195877785714" />
+      <entry key="M30" value="76.3121622777404" />
+      <entry key="H1" value="124.8161046138229" />
+      <entry key="H2" value="172.63264605958378" />
+      <entry key="H4" value="207.45226675053598" />
+      <entry key="D1" value="244.51543138412302" />
+      <entry key="W1" value="251.7637727077667" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NK3h55pqbkeY7YtlzGY87y42SK" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "Application.Unnamed.executor": "Run",
+    "Application.app.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/CursoM/Desktop/develop/lenguageJava",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="App" type="Application" factoryName="Application">
+      <option name="ALTERNATIVE_JRE_PATH" value="temurin-25" />
+      <option name="MAIN_CLASS_NAME" value="objects.App" />
+      <module name="lenguageJava" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.58" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.58" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="77c5609f-82f0-402e-aa85-98c794e69348" name="Changes" comment="" />
+      <created>1796982048118</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796982048118</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="NONE" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/objects/armed/Person.java</url>
+          <line>14</line>
+          <placement>INTER_LINE</placement>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
